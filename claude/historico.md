@@ -6,3 +6,6 @@
 - Pendente (28/12): 2027-01-04, 2027-01-11 e 2027-01-20 ainda citam contato@auracomex.app (aprovados pelo Marcos em 25/12). Marcos deve confirmar o e-mail.
 - Calendário em 28/12: 28/12, 30/12, 04/01, 08/01, 11/01, 18/01, 20/01. 29/12 e 31/12 ficam para notícia do dia. 01/01 feriado.
 - 2026-12-29 | Quantas abas para um embarque? | AuraComex por dentro (reserva; sem notícia oficial confirmada de hoje/ontem: Siscomex só até 23/12, MDIC e Receita não abriram) | fonte: auracomex.app | fundo-06
+- 2026-12-30 | Quanto entra e quanto sai? | AuraComex por dentro (CORRIGIDO às 06:5x: tirei e-mail contato@auracomex.app e botão 'Peça uma demonstração', sem confirmação; mesma regra de 28/12) | fonte: auracomex.app | fundo-04
+- 2027-01-06 | O centro do seu embarque | AuraComex por dentro (novo; faltava quarta dos próximos 5 dias úteis) | fonte: auracomex.app | fundo-07
+- 31/12: notícia do dia (qui) fica para o run de amanhã. Pendente: 04/01, 11/01 e 20/01 ainda citam contato@auracomex.app.
